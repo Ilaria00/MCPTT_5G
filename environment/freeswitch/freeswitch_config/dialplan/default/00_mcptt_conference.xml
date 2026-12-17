@@ -1,0 +1,13 @@
+<include>
+  <extension name="conferenza_riservata">
+    <condition field="destination_number" expression="^3000$"/>
+    <condition field="${sip_authorized}_${conference_allowed}" expression="^true_true$">
+      <action application="answer"/>
+      
+      <action application="conference" data="riunione@mcptt-3gpp-wb++flags{mute}"/>
+      
+      <anti-action application="log" data="WARNING Accesso conferenza NEGATO a ${caller_id_number} (auth=${sip_authorized}, allowed=${conference_allowed})"/>
+      <anti-action application="respond" data="403"/>
+    </condition>
+  </extension>
+</include>

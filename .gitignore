@@ -1,0 +1,9 @@
+*.log
+ptt_scripts/analisi_NAT/ptt_nat_test/
+ptt_scripts/analisi_audio/risultati/
+__pycache__/
+ptt_scripts/analisi_RTT/results/
+environment/freeswitch/freeswitch_config/certs/
+environment/open5gs/old_files/
+environment/freeswitch/freeswitch_config_original/
+ptt_scripts/analisi_RTT/test_PENDING/*.txt

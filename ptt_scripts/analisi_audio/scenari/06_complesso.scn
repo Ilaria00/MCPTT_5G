@@ -1,0 +1,64 @@
+# Scenario 06: copre tutti i casi del floor in sequenza
+# marca rappresenta l'etichetta mostrata nel floor
+
+attesa 4
+
+marca 1) 2003 parla (floor libero)
+2003 request
+attesa 5
+
+marca 2) 2004 negata (pari grado)
+2004 request
+attesa 3
+
+marca 3) 2002 scavalca 2003 (supervisor > agent)
+2002 request
+attesa 5
+
+marca 4) 2003 negata (agent < supervisor)
+2003 request
+attesa 3
+
+marca 5) 2002 rilascia
+2002 release
+attesa 3
+
+marca 6) 2004 parla (floor libero)
+2004 request
+attesa 5
+
+marca 7) 2001 scavalca 2004 (dispatcher > agent)
+2001 request
+attesa 5
+
+marca 8) 2003 release ma non parlava: 2001 deve restare
+2003 release
+attesa 3
+
+marca 9) 2002 IMMINENT_PERIL scavalca 2001
+2002 request IMMINENT_PERIL
+attesa 5
+
+marca 10) 2003 EMERGENCY scavalca 2002
+2003 request EMERGENCY
+attesa 5
+
+marca 11) 2004 EMERGENCY contro EMERGENCY (rifiutato, pari)
+2004 request EMERGENCY
+attesa 5
+
+marca 12) 2001 STANDARD negata (contro emergenza)
+2001 request
+attesa 4
+
+marca 13) 2003 rilascia
+2003 release
+attesa 3
+
+marca 14) 2001 parla (floor di nuovo libero)
+2001 request
+attesa 4
+
+marca 15) 2001 rilascia
+2001 release
+attesa 4

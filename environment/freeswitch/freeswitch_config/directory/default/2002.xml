@@ -1,0 +1,14 @@
+<include>
+  <user id="2002">
+    <params>
+      <param name="password" value="PasswordForte2002"/>
+    </params>
+    <variables>
+      <variable name="user_context" value="default"/>
+      <variable name="accountcode" value="2002"/>
+      <variable name="effective_caller_id_name" value="Extension 2002"/>
+      <variable name="effective_caller_id_number" value="2002"/>
+      <variable name="conference_allowed" value="true"/>
+    </variables>
+  </user>
+</include>
